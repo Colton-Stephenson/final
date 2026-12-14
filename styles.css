@@ -153,3 +153,34 @@ footer a:hover {
     text-decoration: underline;
 }
 
+form#survey {
+   display: flex;
+   flex-flow: column nowrap;
+   gap: 12px;
+}
+
+div.formRow {
+   display: flex;
+   flex-flow: row nowrap;
+   align-items: center;
+   gap: 8px;
+}
+
+div.formRow label {
+   width: 110px;
+}
+
+div.formRow input[type="text"] {
+   flex: 1;
+   min-width: 0;
+}
+
+div.formRow textarea {
+   flex: 1;
+   min-width: 0;
+}
+
+div.formRow input[type="submit"],
+div.formRow input[type="reset"] {
+   width: auto;
+}
