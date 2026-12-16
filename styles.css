@@ -19,8 +19,31 @@
    width: 100%;
    height: auto;
 }
-}
+
+/* Table design
 */
+table {
+   width: 100%;
+   border-collapse: collapse;
+   margin: 20px 0;
+}
+
+th {
+   background-color: #285c27;
+   color: white;
+   padding: 12px;
+   text-align: left;
+}
+
+td {
+   border: 1px solid #cccccc;
+   padding: 10px;
+}
+
+tr:nth-child(even) {
+   background-color: #e8f0e5;
+}
+
 /* Website design
 */
 * {
