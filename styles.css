@@ -6,9 +6,23 @@
    Date:     12/10/2026
    
   
-
+/* Video Encoding
 */
+.video-container {
+   width: 100%;
+   max-width: 800px;
+   margin: 20px auto;
+}
 
+.video-container video {
+   display: block;
+   width: 100%;
+   height: auto;
+}
+}
+*/
+/* Website design
+*/
 * {
     margin: 0; 
     padding: 0;
